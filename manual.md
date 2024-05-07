@@ -34,7 +34,9 @@ Copyright (c) 2024 Takayuki Kamiyama
 
 > bmi-license -l | license && bmi-license -r | read
 
-※ ホームフォルダ/任意のフォルダ名/bmi (PATHをつなげるためには)
+cd bmi 
+
+※ bmi プロジェクトに移動、-l | license オプション時読み込み
 
 ```
 ------------------------- LICENSE --------------------------
