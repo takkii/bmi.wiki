@@ -32,7 +32,7 @@ Copyright (c) 2024 Takayuki Kamiyama
 ---------------------------STATUS---------------------------
 ```
 
-> bmi-license
+> bmi-license -l | license && bmi-license -r | read
 
 ※ ホームフォルダ/任意のフォルダ名/bmi (PATHをつなげるためには)
 
