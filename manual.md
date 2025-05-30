@@ -13,21 +13,21 @@
 bmi 体重(kg) 身長(m)
 
 # 例
-bmi 101.4 1.75
+bmi 99.5 1.75
 ```
 
-> 肥満(2度) : 33.1
+> OverWeight(Lv.2) : 32.5
 
 #### 作者情報
 
 > bmi
 
-```
+```markdown
 ---------------------------STATUS---------------------------
 
-BMI_VERSION : 1.0.1
+BMI_VERSION : 1.0.3.1-2025.05.30
 
-Copyright (c) 2024 Takayuki Kamiyama
+Copyright (c) 2024 - 2025 Takayuki Kamiyama
 
 ---------------------------STATUS---------------------------
 ```
@@ -38,12 +38,12 @@ cd bmi
 
 ※ bmi プロジェクトに移動、-l | license オプション時読み込み
 
-```
+```markdown
 ------------------------- LICENSE --------------------------
 
 The MIT License
 
-Copyright (c) 2024 Takayuki Kamiyama
+Copyright (c) 2013-2025 Takayuki Kamiyama
 
 Permission is hereby granted, free of charge,
 to any person obtaining a copy of this software and
@@ -72,5 +72,9 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------- LICENSE --------------------------
 ```
+
+```markdown
+```
+
 
 以上
